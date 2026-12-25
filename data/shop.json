@@ -1,0 +1,8 @@
+[
+  {"name": "Clay lamp", "price": 250, "for": ["parent", "friend"], "left": 8},
+  {"name": "Star map poster", "price": 600, "for": ["child", "friend"], "left": 3},
+  {"name": "Spice box", "price": 900, "for": ["parent", "cook"], "left": 0},
+  {"name": "Paper plane kit", "price": 350, "for": ["child"], "left": 12},
+  {"name": "Small chilli plant", "price": 180, "for": ["cook", "parent"], "left": 5},
+  {"name": "Travel sketchbook", "price": 420, "for": ["friend", "parent"], "left": 6}
+]
