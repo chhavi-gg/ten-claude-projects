@@ -4,6 +4,14 @@
 
 Ten small projects, from one difficult letter to a help page that shows its proof. Each is one short Python file, and every one runs **without a key**, using example replies.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Beginners who want to build with AI this weekend, and are choosing the Claude API |
+| **Know first** | Simple Python, such as steps 1 to 4 of [Python for AI](https://github.com/chhavi-gg/python-for-ai-step-by-step) |
+| **Why it matters** | A model in a chat window helps one person. The same model inside your own small tool can help everyone you share it with |
+| **At the end** | Ten small tools, and the start of a portfolio |
+| **Time and cost** | 30 to 60 minutes each. Free with the example replies. Using the real model needs a key and may cost money |
+
 ## Start
 
 You need [Python](https://www.python.org/downloads/) 3.10 or newer.
@@ -148,6 +156,20 @@ Then open `http://localhost:8000`. Without a key it only matches words, so try "
 - The code is tested with the real `anthropic` package and a stand-in for the network, not with a paid key yet. If a step fails for you, please open an issue.
 - If the model's safety check stops a request, another model may answer it, and you pay for the one that answers. Batches (project 7) don't do this.
 - `claude-opus-5-6` keeps requests for 30 days.
+
+## Three ideas to try
+
+- **Easy:** Try project 1 on a real letter from a bank or an office, with the private parts removed.
+- **Medium:** Make project 3 practise the job you want, with questions from a real advert.
+- **Harder:** Use project 10 for the help page of a club or shop, and check every answer against its source.
+
+## Where this is used at work
+
+Reading long PDFs, answering with proof and lowering the cost of long text matter to teams in law, support and research.
+
+## Next step
+
+Build something that acts, not only answers: [Ten AI Agent Projects](https://github.com/chhavi-gg/ten-agent-projects). You don't need the Gemini and OpenAI sets too, because the ideas are the same. The whole route is in [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Check your changes
 
